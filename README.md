@@ -2,7 +2,7 @@
 
 ### Software Development Engineer at Zopping
 
-I'm a full stack developer from Bengaluru. I build fast, easy-to-use web apps with **React, Next.js and TypeScript**, and I work with **Node.js, MongoDB, MySQL and Firebase** on the backend.
+I'm a full stack developer based in Bengaluru. I build fast, easy-to-use web apps with **React, Next.js and TypeScript**, and I work with **Node.js, MongoDB, MySQL and Firebase** on the backend.
 
 At Zopping, I work on the admin panel and online stores of an e-commerce platform. I enjoy turning complex features into simple screens, writing clean and reusable code, and finding the real cause of a bug.
 
