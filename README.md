@@ -9,7 +9,7 @@ At Zopping, I work on the admin panel and online stores of an e-commerce platfor
 - 🔭 I'm currently working on **e-commerce admin and storefront apps at Zopping**
 - 💬 Ask me about **React, Next.js, TypeScript and frontend performance**
 - 👨‍💻 See my work at **[sameeer-ahmad.github.io](https://sameeer-ahmad.github.io/)**
-- 📫 Reach me on **[LinkedIn](https://www.linkedin.com/in/sameer-ahmad-aa985428b/)** or at **sam9910333@gmail.com**
+- 📫 Reach me on **[LinkedIn](https://www.linkedin.com/in/sameer-ahmad-aa985428b/)** or at **ahmad17sameer@gmail.com**
 
 ## 💻 Tech stack
 
